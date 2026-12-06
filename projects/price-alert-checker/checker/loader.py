@@ -1,5 +1,3 @@
-# write load_alerts(path) that reads the file, skips bad alerts with a logged warning, and returns the good ones. Also handle a missing file or broken JSON without a crash.
-
 import json
 import logging
 from pathlib import Path
